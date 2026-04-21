@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.ota1{
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px 0;
+    padding: 10px 0 ;
+}
+.bola1{
+    background-color:darkviolet;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 10px;
+}
+.bola2{
+     background-color:darkviolet;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 10px;
+}
+.ota2{
+     background-color: green;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 10px 0;
+    padding: 10px 0 ;
+}
+.ota3{
+      background-color: green;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin: 10px 0;
+    padding: 10px 0 ;
+}
+.bola3{
+     background-color:darkviolet;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 10px;
+}
+.bola4{
+     background-color:darkviolet;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 10px;
+}
+.ota4{
+    background-color: green;
+    display: flex;
+    justify-content: start;
+    gap: 10px;
+    margin: 10px 0;
+    padding: 10px 0 ;
+}
+.bola5{
+     background-color:darkviolet;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 10px;
+}
+.ota5{
+     background-color: green;
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+    margin: 10px 0;
+    padding: 10px 0 ;
+}
